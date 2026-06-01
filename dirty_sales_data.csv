@@ -1,0 +1,11 @@
+OrderID,CustomerName,Product,Category,Region,Quantity,UnitPrice
+101,Amit,Laptop,Electronics,North,2.0,50000.0
+102,Riya,mobile,electronics,west,5.0,15000.0
+103,Sneha,Chair,Furniture,South,,2500.0
+104,,Laptop,Electronics,North,1.0,
+105,Karan,Shoes,Fashion,East,8.0,3000.0
+105,Karan,Shoes,Fashion,East,8.0,3000.0
+106,Meena,,Furniture,south,10.0,2500.0
+107,Raj,Mobile,,West,4.0,15000.0
+108,Anita,chair,furniture,,6.0,2500.0
+109,Vikram,Laptop,Electronics,North,,50000.0

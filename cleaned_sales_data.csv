@@ -1,0 +1,10 @@
+OrderID,CustomerName,Product,Category,Region,Quantity,UnitPrice,Revenue
+101,Amit,Laptop,Electronics,North,2,50000.0,100000.0
+102,Riya,Mobile,Electronics,West,5,15000.0,75000.0
+103,Sneha,Chair,Furniture,South,5,2500.0,12500.0
+104,Unknown,Laptop,Electronics,North,1,17562.5,17562.5
+105,Karan,Shoes,Fashion,East,8,3000.0,24000.0
+106,Meena,Unknown,Furniture,South,10,2500.0,25000.0
+107,Raj,Mobile,Unknown,West,4,15000.0,60000.0
+108,Anita,Chair,Furniture,Unknown,6,2500.0,15000.0
+109,Vikram,Laptop,Electronics,North,5,50000.0,250000.0
